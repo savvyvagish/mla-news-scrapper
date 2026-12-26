@@ -59,4 +59,4 @@ mlas.csv       - input data
 
 Disclaimer
 This tool uses public news sources and AI.
-AI can be wrong. Verify important info manually.
+AI can be wrong, Verify important info manually.
